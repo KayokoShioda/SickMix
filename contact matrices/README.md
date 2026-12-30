@@ -4,8 +4,7 @@ This folder contains contact matrices for mathematical modeling and visualizatio
 
 Contact matrices are based on data from the SickMix study. 
 
-Matrices corresponding to acute gastroenteritis (AGE) and acute respiratory infection (ARI) cases represent self-reported contacts across three survey time points, 
-weighted using MarketScan benchmarks according to age, sex, and diagnosis (AGE/ARI). 
+Matrices corresponding to acute gastroenteritis (AGE) and acute respiratory infection (ARI) cases represent self-reported contacts across three survey time points, weighted using MarketScan benchmarks according to age, sex, and diagnosis (AGE/ARI). To account for uncertainty, we generated 500 bootstrap resamples by sampling cases with replacement, using the post-stratification weights as sampling probabilities. Age-specific mean contacts represent the contact means of the resulting bootstrap estimates.
 
 Matrices corresponding to household members are based on self-reported contacts of household members of acute gastroenteritis and acute respiratory infection cases across two survey time points. 
 
